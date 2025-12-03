@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Conifile (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Conifile (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
